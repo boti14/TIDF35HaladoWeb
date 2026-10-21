@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmónia Kórus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Fejléc és Navigáció -->
+    <header>
+        <div class="logo"> Harmónia Kórus</div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Kezdőlap</a></li>
+                <li><a href="#rolunk">Rólunk</a></li>
+                <li><a href="#esemenyek">Események</a></li>
+                <li><a href="#kapcsolat">Kapcsolat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Fő kiemelt rész (Hero) -->
+    <section class="hero">
+        <h1>Üdvözöljük a Harmónia Kórus weboldalán!</h1>
+        <p>Ahol a hangok találkoznak és élménnyé válnak.</p>
+        <a href="#esemenyek" class="btn">Közelgő koncertek</a>
+    </section>
+
+    <!-- Rólunk szekció -->
+    <section id="rolunk" class="container">
+        <h2>Rólunk</h2>
+        <p>Kórusunk 2015-ben alakult azzal a céllal, hogy elhozza a klasszikus és modern kórusmuzsika szépségét a közönségnek. Próbáinkat hetente kétszer tartjuk, és mindig örömmel fogadunk új tagokat!</p>
+    </section>
+
+    <!-- Közelgő események szekció -->
+    <section id="esemenyek" class="container gray-bg">
+        <h2>Közelgő Koncertek</h2>
+        <div class="event-card">
+            <h3>Tavaszi Hangverseny</h3>
+            <p><strong>Dátum:</strong> 2024. május 15. 18:00</p>
+            <p><strong>Helyszín:</strong> Városi Hangversenyterem</p>
+            <p>Műsoron: Reneszánsz és barokk dalok, valamint modern feldolgozások.</p>
+        </div>
+    </section>
+
+    <!-- Kapcsolat / Jelentkezés szekció -->
+    <section id="kapcsolat" class="container">
+        <h2>Csatlakozz hozzánk!</h2>
+        <form class="contact-form">
+            <label for="name">Név:</label>
+            <input type="text" id="name" name="name" required placeholder="Teljes neved">
+
+            <label for="email">E-mail cím:</label>
+            <input type="email" id="email" name="email" required placeholder="email@pelda.hu">
+
+            <label for="voice">Szólam (ha tudod):</label>
+            <select id="voice" name="voice">
+                <option value="szopran">Szoprán</option>
+                <option value="alt">Alt</option>
+                <option value="tenor">Tenor</option>
+                <option value="basszus">Basszus</option>
+                <option value="nem-tudom">Még nem tudom</option>
+            </select>
+
+            <label for="message">Üzenet:</label>
+            <textarea id="message" name="message" rows="4" placeholder="Írj nekünk..."></textarea>
+
+            <button type="submit" class="btn">Jelentkezés küldése</button>
+        </form>
+    </section>
+
+    <!-- Lábléc -->
+    <footer>
+        <p>&copy; 2024 Harmónia Kórus. Minden jog fenntartva.</p>
+    </footer>
+
+</body>
+</html>
