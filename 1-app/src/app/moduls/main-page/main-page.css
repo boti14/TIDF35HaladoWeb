@@ -1,0 +1,19 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 104px);
+  display: flex;
+  align-items: center;
+}
+
+.button-container {
+  justify-content: center;
+  display: flex;
+  flex-grow: 1;
+
+  .buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+}
